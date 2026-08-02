@@ -1,0 +1,5 @@
+[build]
+rustc-wrapper = "./wrapper.sh"
+
+[target.wasm32-unknown-unknown]
+runner = "./wrapper.sh"
